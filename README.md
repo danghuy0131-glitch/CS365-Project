@@ -19,13 +19,13 @@ Bước 1: Tải toàn bộ source code của dự án
 - Giải nén file ZIP vào một thư mục trên máy tính.
 - Đảm bảo các file sau nằm trong cùng một thư mục:
 Elevator_Project/
- elevator_hud.py
- tb_elevator.vhd
- request_reg.vhd
- door_timer.vhd
- controller.vhd
- display.vhd
- elevator_top.vhd
+elevator_hud.py
+tb_elevator.vhd
+request_reg.vhd
+door_timer.vhd
+controller.vhd
+display.vhd
+elevator_top.vhd
 
 
 Bước 2: Cài đặt Python 3
