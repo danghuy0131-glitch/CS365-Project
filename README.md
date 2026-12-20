@@ -12,7 +12,58 @@ Project làm mô phỏng bộ điều khiển thang máy 4 tầng (tầng `0` đ
 * **`tb_elevator.vhd`**: Testbench kiểm thử tự động các kịch bản của mạch.
 * **`elevator_hud.py`**: Giao diện trực quan bằng Python để theo dõi từng chu kỳ clock, tín hiệu, đèn LED/7 đoạn và bấm gọi tầng tương tác.
 
-## Cách dùng nhanh
+## HƯỚNG DẪN CÀI ĐẶT VÀ CHẠY ỨNG DỤNG MÔ PHỎNG THANG MÁY VHDL BẰNG GHDL
+Bước 1: Tải toàn bộ source code của dự án
+- Mở GitHub chứa dự án.
+- Nhấn Code → Download ZIP để tải toàn bộ source code.
+- Giải nén file ZIP vào một thư mục trên máy tính.
+- Đảm bảo các file sau nằm trong cùng một thư mục:
+Elevator_Project/
+│
+├── elevator_hud.py
+├── tb_elevator.vhd
+├── request_reg.vhd
+├── door_timer.vhd
+├── controller.vhd
+├── display.vhd
+└── elevator_top.vhd
 
-* Chạy mô phỏng/kiểm tra phần cứng bằng các file `.vhd` trên trình mô phỏng VHDL (như ModelSim).
-* Chạy giao diện trực quan bằng lệnh `python elevator_hud.py` (đặt chung thư mục với các file RTL nếu chạy chế độ mô phỏng RTL trực tiếp).
+
+Bước 2: Cài đặt Python 3
+- Tải và cài đặt Python 3.
+- Trong quá trình cài đặt, chọn Add Python to PATH.
+- Đảm bảo Python có hỗ trợ Tkinter để chạy giao diện đồ họa.
+Kiểm tra Python đã được cài đặt thành công bằng lệnh:
+python --version
+
+
+Bước 3: Cài đặt trình mô phỏng VHDL GHDL
+- Tải và cài đặt GHDL.
+- Sau khi cài đặt, thêm đường dẫn chứa file thực thi GHDL vào biến môi trường PATH.
+- GHDL sẽ được sử dụng để biên dịch và mô phỏng các file VHDL trong dự án.
+Kiểm tra GHDL đã được cài đặt thành công bằng lệnh:
+ghdl --version
+
+
+Bước 4: Mở dự án bằng Visual Studio Code
+- Mở Visual Studio Code (VS Code).
+- Chọn File → Open Folder.
+- Chọn thư mục dự án đã giải nén ở Bước 1.
+- Kiểm tra lại các file Python và VHDL đã xuất hiện trong Explorer.
+- Mở Terminal tích hợp trong VS Code bằng tổ hợp phím:
+Ctrl + `
+
+
+Bước 5: Chạy ứng dụng mô phỏng
+Trong Terminal của VS Code, kiểm tra Python và GHDL bằng hai lệnh:
+python --version
+ghdl --version
+
+
+Nếu cả hai đều hoạt động bình thường, chạy ứng dụng bằng lệnh:
+python elevator_hud.py
+
+
+Sau khi chạy thành công, giao diện mô phỏng thang máy (Elevator HUD) sẽ xuất hiện.
+
+Giao diện sẽ sử dụng GHDL để mô phỏng phần cứng VHDL thực tế (Real VHDL RTL Simulation) và hiển thị trạng thái hoạt động của thang máy trực quan trên màn hình.
